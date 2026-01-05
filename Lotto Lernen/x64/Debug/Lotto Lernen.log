@@ -1,0 +1,4 @@
+﻿  Main.c
+G:\Meine Ablage\Uni\Semester 1\Programmieren\Mirva\Lotto Lernen\Lotto Lernen\Main.c(22,11): warning C4013: "fdoppelt" undefiniert; Annahme: extern mit Rückgabetyp int
+G:\Meine Ablage\Uni\Semester 1\Programmieren\Mirva\Lotto Lernen\Lotto Lernen\Main.c(41,8): warning C4013: "time" undefiniert; Annahme: extern mit Rückgabetyp int
+  Lotto Lernen.vcxproj -> G:\Meine Ablage\Uni\Semester 1\Programmieren\Mirva\Lotto Lernen\x64\Debug\Lotto Lernen.exe
